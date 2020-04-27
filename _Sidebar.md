@@ -4,7 +4,7 @@
 * Mises à jour
 * 
 * 
-* 
+* [Signalement de bugs](https://github.com/mathis-kdio/stockpotatoes/issues)
 * FAQ
 * Credits
 
