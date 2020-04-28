@@ -3,8 +3,9 @@
 ### Enlever les boutons
 Dans chaque module de hotpotatoes, cliquer sur Option, Configurer l'aspect de la page Web.
 
-Cliquer sur l'onglet bouton (écran ci-dessous) et décochez les éventuels boutons de navigation
-
+Cliquer sur l'onglet bouton (écran ci-dessous) et décochez les éventuels boutons de navigation. Mais laissez coché "Inclure un bouton Index ou Sommaire".  
+Remplissez le libellé avec "Abandon - Autre exercice" et mettre "../../../accueil_eleve.php" pour le chemin.  
+Voir l'image ci-dessous :  
 ![HotPotatoes_buttons](https://stockpotatoes.ovh/include/images/doc/HotPotatoes_buttons.png)
 
 ### Récupérer les résultats de vos élèves
