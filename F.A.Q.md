@@ -24,6 +24,9 @@ Il vous suffit de les créer en lieu et place des thèmes d’étude.
 Pour information, la création d’une matière entraîne la création d’un répertoire sur le disque dans lequel seront rangés les exercices. Les niveaux sont un simple filtre sur une matière.
 ***
 ### Comment faire pour abandonner un exercice en cours
+Si l’élève va jusqu’au bout après avoir répondu correctement à ses questions, il retourne sur la page accueil_eleve.php.  
+Si l’élève désire abandonner en cours de route, il doit utiliser le bouton "Abandonner - Choisir un autre exercice" que vous aurez configuré lors de la création de l'exercice.
+Tout cela est expliqué [sur cette page !](https://github.com/mathis-kdio/stockpotatoes/wiki/Configurer-Hotpotatoes)
 ***
 ### Les questions de l’exercice Hotpotatoes ne s’affichent pas. Seules les consignes s’affichent.
 Vous avez probablement repris un ancien exercice dans la dernière version Hotpotatoes 6. Un ancien QCM fait avec la version 5 ET POSSEDANT un texte d’accompagnement (consigne), pose problème.  
