@@ -1,6 +1,6 @@
 * [Accueil](https://github.com/mathis-kdio/stockpotatoes/wiki/Accueil)
 * [Installation](https://github.com/mathis-kdio/stockpotatoes/wiki/Installation)
-* Configuration
+* [Configuration](https://github.com/mathis-kdio/stockpotatoes/wiki/Configuration)
 * Mises à jour
 * 
 * 
