@@ -1,7 +1,7 @@
 * [Accueil](https://github.com/mathis-kdio/stockpotatoes/wiki/Accueil)
 * [Installation](https://github.com/mathis-kdio/stockpotatoes/wiki/Installation)
 * [Configuration](https://github.com/mathis-kdio/stockpotatoes/wiki/Configuration)
-⋅⋅* Configuration de Stockpotatoes
+⋅⋅⋅ Configuration de Stockpotatoes
 ⋅⋅* [Configuration HotPotatoes](https://github.com/mathis-kdio/stockpotatoes/wiki/Configurer-Hotpotatoes)
 * Mises à jour
 * [Utilisation](https://github.com/mathis-kdio/stockpotatoes/wiki/Utilisation)
