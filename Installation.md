@@ -19,10 +19,11 @@ Vous n'avez plus qu'à suivre les consignes qui s'affichent et détaillées ci-d
 ### Droits d'écriture
 Cette première étape sera la plus délicate en raison des droits en écriture (voir-ci-dessous). Vous n'avez pas a vous soucier des droits pour une installation en local ou une installation chez Free.
 
-Droits en écriture L'installation tentera de donner les droits en écriture (chmod 777) sur les 4 éléments suivants : *Le dossier Exercices (voir ci-dessous)
-*Le dossier Connections
-*Le fichier Connections//gestion_pass.inc.php (mots de passe)
-*Le fichier Connections/ conn_intranet.php (paramètres de connection)
+Droits en écriture L'installation tentera de donner les droits en écriture (chmod 777) sur les 4 éléments suivants :
+* Le dossier Exercices (voir ci-dessous)
+* Le dossier Connections
+* Le fichier Connections//gestion_pass.inc.php (mots de passe)
+* Le fichier Connections/ conn_intranet.php (paramètres de connection)
 
 Cette opération n'est pas toujours possible pour certains hébergeurs. A vérifier donc...
 ***
