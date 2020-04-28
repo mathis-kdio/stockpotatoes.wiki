@@ -1,7 +1,8 @@
 # Bienvenue sur le wiki de Stockpotatoes 3 !
 
 # ANCIENNE DOCUMENTATION
-[Documentation de Stockpoatoes](https://stockpotatoes.ovh/Documentation.pdf)
+[Documentation de Stockpotatoes](https://stockpotatoes.ovh/Documentation.pdf)
+
 [Documentation d'installation](https://stockpotatoes.ovh/illustration.pdf)
 
 ## Introduction
