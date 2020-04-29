@@ -11,11 +11,8 @@ Il est conseillé de faire un tour sur le site de [stockpotatoes.ovh](https://st
 * [Mise à jour](https://github.com/mathis-kdio/stockpotatoes/wiki/Mise-%C3%A0-jour)
 * [Utilisation](https://github.com/mathis-kdio/stockpotatoes/wiki/Utilisation)
   * [Mots de passes](https://github.com/mathis-kdio/stockpotatoes/wiki/Mots-de-passe)
+  * [Résultats](https://github.com/mathis-kdio/stockpotatoes/wiki/R%C3%A9sultats)
 * [Signalement de bugs](https://github.com/mathis-kdio/stockpotatoes/wiki/Signalement-de-bugs)
 * [F.A.Q](https://github.com/mathis-kdio/stockpotatoes/wiki/F.A.Q)
-* Credits
+* Remerciement
 * [Licence](https://github.com/mathis-kdio/stockpotatoes/wiki/Licence)
-
-
-
-
