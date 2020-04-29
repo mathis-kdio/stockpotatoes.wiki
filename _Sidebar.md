@@ -1,4 +1,5 @@
 * [Accueil](https://github.com/mathis-kdio/stockpotatoes/wiki/Accueil)
+* [Sommaire](https://github.com/mathis-kdio/stockpotatoes/wiki/Sommaire)
 * [Démo](https://github.com/mathis-kdio/stockpotatoes/wiki/D%C3%A9mo)
 * [Installation](https://github.com/mathis-kdio/stockpotatoes/wiki/Installation)
 * [Configuration](https://github.com/mathis-kdio/stockpotatoes/wiki/Configuration)
