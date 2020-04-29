@@ -1,4 +1,4 @@
-# La configuration de Stockpotatoes
+# Configurations nécessaires avant de commencer
 
 ### Configuration de Stockpotatoes
 Après avoir installé Stockpotatoes, vous aurez besoin de configurer Stockpotatoes. Vous aurez donc besoin de créer au moins : 
