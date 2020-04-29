@@ -5,7 +5,7 @@
 * [Configuration](https://github.com/mathis-kdio/stockpotatoes/wiki/Configuration)
   * [Configuration de Stockpotatoes](https://github.com/mathis-kdio/stockpotatoes/wiki/Configurer-Stockpotatoes)
   * [Configuration de HotPotatoes](https://github.com/mathis-kdio/stockpotatoes/wiki/Configurer-Hotpotatoes)
-* Mises à jour
+* [Mise à jour](https://github.com/mathis-kdio/stockpotatoes/wiki/Mise-%C3%A0-jour)
 * [Utilisation](https://github.com/mathis-kdio/stockpotatoes/wiki/Utilisation)
   * [Mots de passes](https://github.com/mathis-kdio/stockpotatoes/wiki/Mots-de-passe)
 * [Signalement de bugs](https://github.com/mathis-kdio/stockpotatoes/wiki/Signalement-de-bugs)
