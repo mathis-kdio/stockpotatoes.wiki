@@ -10,4 +10,5 @@
 * [Signalement de bugs](https://github.com/mathis-kdio/stockpotatoes/wiki/Signalement-de-bugs)
 * [F.A.Q](https://github.com/mathis-kdio/stockpotatoes/wiki/F.A.Q)
 * Credits
+* [Licence](https://github.com/mathis-kdio/stockpotatoes/wiki/Licence)
 
