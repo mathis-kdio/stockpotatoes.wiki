@@ -1,7 +1,7 @@
-Il est conseillé de faire un tour sur le site de [stockpotatoes.ovh](https://stockpotatoes.ovh) si ce n'est pas déjà fait!
+Il est conseillé de faire un tour sur le site de [stockpotatoes.ovh](https://stockpotatoes.ovh) si ce n'est pas déjà fait !
 
 # Sommaire :
-* [Accueil](https://github.com/mathis-kdio/stockpotatoes/wiki/Accueil)
+* [Fonctionnalités](https://github.com/mathis-kdio/stockpotatoes/wiki/Fonctionnalit%C3%A9s)
 * [Sommaire](https://github.com/mathis-kdio/stockpotatoes/wiki/Sommaire)
 * [Démo](https://github.com/mathis-kdio/stockpotatoes/wiki/D%C3%A9mo)
 * [Installation](https://github.com/mathis-kdio/stockpotatoes/wiki/Installation)
